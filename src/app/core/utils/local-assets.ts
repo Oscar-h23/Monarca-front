@@ -62,5 +62,14 @@ export const localAssetPaths = new Set<string>([
   "Nosotros_img/Sebastian.png",
   "Nosotros_img/portada_nosotros.png",
   "nuevo_ingreso.png",
-  "portada_accesorio/portada_accesorios_1.png"
+  "portada_accesorio/portada_accesorios_1.png",
+  "portada.png",
+  "portada_tops/Portada_Tops.png",
+  "portada_bottoms/portada_bottom_1.png",
+  "portada_calzados/portada_calzado_2.png",
+  "video_horizontal.mp4",
+  "Nosotros_img/Luz.png",
+  "Nosotros_img/modelo.png",
+  "contactanos_img/Portada1_contacto.png",
+  "contactanos_img/formulario_contacto.png"
 ]);
